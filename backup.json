@@ -1,0 +1,34 @@
+[
+  {
+    "id": 6,
+    "fullname": "BIOH KUAM",
+    "staff_id": "001",
+    "check_in": "2026-05-21T11:42:29.000Z",
+    "attendance_date": "2026-05-21T00:00:00.000Z",
+    "status": "Late"
+  },
+  {
+    "id": 7,
+    "fullname": "BIOH KUMAH RANSFORD",
+    "staff_id": "URS019",
+    "check_in": "2026-05-21T16:04:42.000Z",
+    "attendance_date": "2026-05-21T00:00:00.000Z",
+    "status": "Late"
+  },
+  {
+    "id": 8,
+    "fullname": "AGYAPONG ERIC",
+    "staff_id": "URS014",
+    "check_in": "2026-05-21T16:05:00.000Z",
+    "attendance_date": "2026-05-21T00:00:00.000Z",
+    "status": "Late"
+  },
+  {
+    "id": 9,
+    "fullname": "ASAMOAH LUCY",
+    "staff_id": "URS005",
+    "check_in": "2026-05-21T16:22:03.000Z",
+    "attendance_date": "2026-05-21T00:00:00.000Z",
+    "status": "Late"
+  }
+]
